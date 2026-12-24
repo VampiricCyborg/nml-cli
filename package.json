@@ -13,6 +13,7 @@
   "scripts": {
     "build": "tsc",
     "bench": "npm run build && node bench/run.mjs",
+    "bench:verify": "npm run build && node bench/verify.mjs",
     "lint": "eslint src test eslint.config.js",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
